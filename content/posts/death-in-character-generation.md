@@ -12,6 +12,14 @@ draft: true
 
    > In his second term of service, the rapidly maturing Jamison finds himself faced with some danger [survival throw required is 5+, with a DM of +2 allowed for intelligence; he rolls 3, which is the lowest possible and still survive (3+2=5)] possibly a pirate raid, but does stay alive.
 
+   The rule's reputation, for a line on how famous it became (_Darths & Droids_, episode 1948, 2026):
+
+   > For early Traveller players, “being killed during character generation” became something of a badge of honour.
+
+   And the fatigue with it (1d6 Orcas, “Traveller's character creation is still unsurpassed,” 2026):
+
+   > It’s a shame that it has all been reduced to the “die in character creation” meme.
+
 2. **What Book 1 says.** Each four-year term starts with a survival throw on two dice, and failing it ends the character (p. 5):
 
    > Survival: Each term of service involves some danger; during the term, a character must successfully throw his service's survival number to avoid death in the line of duty. Each service also has DMs which may apply. Failure to successfully achieve the survival throw results in death; a new character must be generated.
@@ -48,6 +56,11 @@ draft: true
 
    He frames it as a levelless system: "characters may get better, but they don't level up; they improve in skills, but at a cost in age."
 
+   The community's defenses run the same way:
+   - Golan2072, Citizens of the Imperium, 2011: "The chance of death during character generation, therefore, exists in order to make higher skills rarer and more valuable."
+   - Etarnon, commenting on Stargazer's retro review, 2010: "The save vs death mechanic was put in there so that the player had to choose whether to re-enlist or not"
+   - jawillroy, Citizens of the Imperium, 2008: "if you really want the benefits of a long career, you have to take your lumps"
+
 5. **What came after (keep this short).** The 1981 revision of Book 1 added an optional rule (1981 Book 1, p. 10):
 
    > Optional Rule: If the referee or player so indicates prior to character generation, then a failure of the survival roll can be converted to injury. The character is not dead, but instead is injured, and leaves the service (after recovery) having served only two years of the four year term.
@@ -64,6 +77,18 @@ draft: true
    - Let a player stop at any time but give no second chance.
    - Run character generation together, so a death becomes a shared story and the next character knew the dead one.
 
+   What other tables say, for and against:
+   - James Maliszewski, _Grognardia_, 2025: "The original system's ruthlessness is not a flaw; it's a feature." And: "Character generation isn't just prep; it's your character's first adventure."
+   - Robert Weaver, _Ancient Faith in the Far Future_, 2022: "Every Traveller PC's first adventure is his Prior Career." He reports putting the idea to Marc Miller at TravellerCon 2022, who said "Yes, that's exactly right." Secondhand; cite it as Weaver's account.
+   - Marc Miller with Jeff Zeitlin, _Freelance Traveller_, November/December 2017: "Even if your character dies during generation, he or she deserves a name to be remembered by." (It opens: "It has often been said that Traveller character generation is a game in itself.")
+   - ravells, Citizens of the Imperium, 2008: "it lends an enjoyment and suspense to chargen which is otherwise an unemotional process."
+   - Robert, commenting on Stargazer's retro review, 2009: "Actually dying in character generation was a good thing! It gave you the chance to start over."
+   - Derek the Hunter, commenting on _Grognardia_, 2025: "Indeed, it’s the best part of the game."
+   - Dick McGee, the next day, same thread: "A game where character generation really was the best part of the game wouldn’t be worth playing."
+   - Renaissance Man, Citizens of the Imperium, 2008: "Having the possibility of death in chargen doesn't raise the stakes; it lowers them"
+   - Stargazer, 2009: "Back in the day we just ignored that result."
+   - aramis, Citizens of the Imperium, 2004, on everything after 1977: "in all later editions (MT, TNE, T4, T20), the medical discharge is the default, and death is the GM option."
+
 7. **Close.** One line on what the rule teaches about the game: the universe was dangerous before you arrived in it. Book 1 keeps the dice on death after character generation too, at the end of every low passage (p. 21):
 
    > Because of the intrinsic dangers of this method of travel, a basic throw of 5+ applies when the journey is over and a low passenger is revived. Failure of the throw results in death.
@@ -79,3 +104,10 @@ Next week teaser, in the house pattern: _Rolling the Adventure_, where Books 2 a
 - _Book 1: Characters and Combat_, Game Designers' Workshop, 1977.
 - _Book 1: Characters and Combat_, Game Designers' Workshop, revised 1981, as reprinted in _The Basic Books_, Far Future Enterprises, 2001.
 - Stargazer (Michael Wolf), ["Interview with Marc Miller,"](https://stargazersworld.com/2017/05/15/interview-with-marc-miller/) _Stargazer's World_, May 15, 2017.
+- Stargazer, ["Retro review: Traveller,"](https://stargazersworld.com/2008/12/18/retro-review-traveller/) _Stargazer's World_, December 18, 2008, and its comments.
+- James Maliszewski, ["Traveller Distinctives: Character Generation,"](https://grognardia.blogspot.com/2025/04/traveller-distinctives-character.html) _Grognardia_, April 21, 2025, and its comments.
+- Robert Weaver, ["About Dying in Character Creation,"](https://ancientfarfuture.blogspot.com/2022/06/about-dying-in-character-creation.html) _Ancient Faith in the Far Future_, June 10, 2022.
+- Marc Miller with Jeff Zeitlin, ["Quick Character Generation for Conventions,"](https://www.freelancetraveller.com/features/rules/chargen/quickforcons.html) _Freelance Traveller_, November/December 2017.
+- Citizens of the Imperium threads: ["In Defense of Dying in Traveller Chargen"](https://travellerrpg.com/goto/post?id=386177) (2011), ["Death during character generation"](https://travellerrpg.com/threads/death-during-character-generation.15459) (2008), and ["So you've failed your survival roll"](https://travellerrpg.com/threads/so-youve-failed-your-survival-roll.10569/page-5) (2004).
+- _Darths & Droids_, ["Episode 1948: Lovas in the Air Strike,"](https://darthsanddroids.net/episodes/1948.html) September 28, 2026.
+- 1d6 Orcas, ["Traveller's character creation is still unsurpassed,"](https://1d6orcas.substack.com/p/travellers-character-creation-is) February 7, 2026.
