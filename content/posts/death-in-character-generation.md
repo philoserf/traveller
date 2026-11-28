@@ -64,15 +64,12 @@ draft: true
 
    He frames it as a levelless system: "characters may get better, but they don't level up; they improve in skills, but at a cost in age."
 
-   He said the same in 1983, writing for referees designing their own careers (Marc W. Miller, “Character Generation System Design,” _Journal of the Travellers' Aid Society_ #15, p. 30; OCR from the archive.org scan, check against the page image):
+   He said the same in 1983, writing for referees designing their own careers (Marc W. Miller, “Character Generation System Design,” _Journal of the Travellers' Aid Society_ #15, p. 30, checked against the archive.org scan):
 
-   > Make the character work for skills and benefits. Survival and career progress should never be too easy.
+   > _Make the character work for skills and benefits._ Survival and career progress should never be too easy.
 
    > A character who gets all the skills, always lives, and then gets great benefits and a huge fortune is not much of a challenge to play, and will upset a campaign's balance. For each benefit, skill, or monetary reward, the individual should have to pay, in chances taken, in years aged, in choices made.
-
-   The OCR reads "campaign s"; the apostrophe is a guess until checked.
-
-   The community's defenses run the same way:
+   > The community's defenses run the same way:
    - Golan2072, Citizens of the Imperium, 2011: "The chance of death during character generation, therefore, exists in order to make higher skills rarer and more valuable."
    - Etarnon, commenting on Stargazer's retro review, 2010: "The save vs death mechanic was put in there so that the player had to choose whether to re-enlist or not"
    - jawillroy, Citizens of the Imperium, 2008: "if you really want the benefits of a long career, you have to take your lumps"
