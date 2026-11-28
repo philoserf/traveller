@@ -40,6 +40,14 @@ draft: true
 
 4. **Why it is there.** Every reenlistment is a bet. Another term buys another skill, another mustering-out roll, and a higher rank. It also brings another survival throw and, after the fourth term, aging. Without death, the bet has no stakes and every character serves to retirement. Death is also the only thing that ends a career while the dice are still in your hand, so the player is choosing at the table, not just rolling.
 
+   Marc Miller's own answer, forty years on (Stargazer, "Interview with Marc Miller," 2017):
+
+   > When we first started playing (and testing), many players were creating experienced retirees with loads of skills and loads of money. I had an intuitive understanding that there had to be some risk they faced in this pre-generation system, and I added the chance that they could die.
+   >
+   > People still argue about whether that's right.
+
+   He frames it as a levelless system: "characters may get better, but they don't level up; they improve in skills, but at a cost in age."
+
 5. **What came after (keep this short).** The 1981 revision of Book 1 added an optional rule (1981 Book 1, p. 10):
 
    > Optional Rule: If the referee or player so indicates prior to character generation, then a failure of the survival roll can be converted to injury. The character is not dead, but instead is injured, and leaves the service (after recovery) having served only two years of the four year term.
@@ -70,3 +78,4 @@ Next week teaser, in the house pattern: _Rolling the Adventure_, where Books 2 a
 
 - _Book 1: Characters and Combat_, Game Designers' Workshop, 1977.
 - _Book 1: Characters and Combat_, Game Designers' Workshop, revised 1981, as reprinted in _The Basic Books_, Far Future Enterprises, 2001.
+- Stargazer (Michael Wolf), ["Interview with Marc Miller,"](https://stargazersworld.com/2017/05/15/interview-with-marc-miller/) _Stargazer's World_, May 15, 2017.
