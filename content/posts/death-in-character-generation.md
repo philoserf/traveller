@@ -64,6 +64,14 @@ draft: true
 
    He frames it as a levelless system: "characters may get better, but they don't level up; they improve in skills, but at a cost in age."
 
+   He said the same in 1983, writing for referees designing their own careers (Marc W. Miller, “Character Generation System Design,” _Journal of the Travellers' Aid Society_ #15, p. 30; OCR from the archive.org scan, check against the page image):
+
+   > Make the character work for skills and benefits. Survival and career progress should never be too easy.
+
+   > A character who gets all the skills, always lives, and then gets great benefits and a huge fortune is not much of a challenge to play, and will upset a campaign's balance. For each benefit, skill, or monetary reward, the individual should have to pay, in chances taken, in years aged, in choices made.
+
+   The OCR reads "campaign s"; the apostrophe is a guess until checked.
+
    The community's defenses run the same way:
    - Golan2072, Citizens of the Imperium, 2011: "The chance of death during character generation, therefore, exists in order to make higher skills rarer and more valuable."
    - Etarnon, commenting on Stargazer's retro review, 2010: "The save vs death mechanic was put in there so that the player had to choose whether to re-enlist or not"
@@ -78,6 +86,10 @@ draft: true
    > Should a player truly consider the character so poor as to be beyond help, the low survival rate of the Scout Service may make it the best career choice.
 
    Starter Traveller (1983, Book 1 p. 10; OCR) keeps both: the 1977 death and the 1981 option.
+
+   Book 6, _Scouts_ (1983, p. 11), keeps death and offers a different way out, with no injury: the character just leaves. Its Scouts throw for survival every year, not every term.
+
+   > If the throw is not successful, the character has died, and character generation stops. If desired, the _optional survival rule_ may be used: the character leaves the Service immediately and does not count the current term of service toward mustering out benefits.
 
    MegaTraveller turned the default around (_Players' Manual_, 1987, p. 14):
 
@@ -131,6 +143,8 @@ Next week teaser, in the house pattern: _Rolling the Adventure_, where Books 2 a
 - _Book 1: Characters and Combat_, Game Designers' Workshop, 1977.
 - _Book 1: Characters and Combat_, Game Designers' Workshop, revised 1981, as reprinted in _The Basic Books_, Far Future Enterprises, 2001.
 - _Starter Traveller_, Game Designers' Workshop, 1983.
+- _Book 6: Scouts_, Game Designers' Workshop, 1983.
+- Marc W. Miller, “Character Generation System Design,” [_Journal of the Travellers' Aid Society_ #15](https://archive.org/details/traveller-jtas-15-scan-600), Game Designers' Workshop, 1983, pp. 27 and 30.
 - _MegaTraveller Players' Manual_, Game Designers' Workshop, 1987.
 - _Traveller: The New Era_, Game Designers' Workshop, 1993.
 - _Traveller5_, Book 1, Far Future Enterprises, 2013.
