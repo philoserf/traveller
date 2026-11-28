@@ -12,13 +12,13 @@ draft: true
 
    > In his second term of service, the rapidly maturing Jamison finds himself faced with some danger [survival throw required is 5+, with a DM of +2 allowed for intelligence; he rolls 3, which is the lowest possible and still survive (3+2=5)] possibly a pirate raid, but does stay alive.
 
-   The rule was noticed at once. Forrest Johnson's capsule review of Traveller (_The Space Gamer_ #28, May/June 1980, p. 28; OCR):
+   The rule was noticed at once. Forrest Johnson's capsule review of Traveller (_The Space Gamer_ #28, May/June 1980, p. 28, checked against the scan):
 
    > Character's early lives (and perhaps their untimely deaths before play even starts) are ruled by a quick series of die rolls.
 
-   By that November a reviewer was selling a rival on its absence. Stefan Jones on FGU's _Space Opera_ (_The Space Gamer_ #33, November 1980, p. 30; OCR):
+   By that November a reviewer was selling a rival on its absence. Stefan Jones on FGU's _Space Opera_ (_The Space Gamer_ #33, November 1980, p. 30, checked against the scan):
 
-   > Player characters get their training in a Traveller-like military service, but with choice of what skills they want, and no chance of missing a ‘survival roll.’
+   > Player characters get their training in a _Traveller_-like military service, but with choice of what skills they want, and no chance of missing a “survival roll.”
 
    The rule's reputation, for a line on how famous it became (_Darths & Droids_, episode 1948, 2026):
 
@@ -110,8 +110,8 @@ draft: true
    - Run character generation together, so a death becomes a shared story and the next character knew the dead one.
 
    House rules in print, early on:
-   - William A. Barton, “Terrorists in Traveller,” _The Space Gamer_ #46, December 1981, p. 8 (OCR): “If a character misses a survival check, roll two dice. On 6 or less he is dead. On 7+ he is wounded and discharged”
-   - Dan Perez, “Competitive Citizens,” _The Space Gamer_ #70, July/August 1984, pp. 27–28 (OCR): “It can be a hassle to start all over again if a player blows a survival roll early in his or her character's career. In order to avoid this kind of hassle, I allow a player to miss one survival roll and still have the character survive, if the blown roll occurs in the first eight years of service.”
+   - William A. Barton, “Terrorists in Traveller,” _The Space Gamer_ #46, December 1981, p. 8, checked against the scan: “If a character misses a survival check, roll two dice. On 6 or less he is dead. On 7+ he is wounded and discharged”
+   - Dan Perez, “Competitive Citizens,” _The Space Gamer_ #70, July/August 1984, pp. 28–29, checked against the scan (the magazine prints “hassle. I”): “It can be a hassle to start all over again if a player blows a survival roll early in his or her character's career. In order to avoid this kind of hassle[,] I allow a player to miss one survival roll and still have the character survive, if the blown roll occurs in the first eight years of service.”
 
    What other tables say, for and against:
    - James Maliszewski, _Grognardia_, 2025: "The original system's ruthlessness is not a flaw; it's a feature." And: "Character generation isn't just prep; it's your character's first adventure."
@@ -147,7 +147,7 @@ Next week teaser, in the house pattern: _Rolling the Adventure_, where Books 2 a
 - _Traveller5_, Book 1, Far Future Enterprises, 2013.
 - _Traveller Core Rulebook_, Mongoose Publishing, 2022 update.
 - [_Cepheus Engine SRD_](https://github.com/orffen/cepheus-srd/blob/master/src/book1/character-creation.md), “Survival.”
-- Forrest Johnson, Capsule Reviews, _The Space Gamer_ #28, May/June 1980; Stefan Jones, Capsule Reviews, #33, November 1980; William A. Barton, “Terrorists in Traveller,” #46, December 1981; Dan Perez, “Competitive Citizens,” #70, July/August 1984.
+- Forrest Johnson, Capsule Reviews, _The Space Gamer_ #28, May/June 1980; Stefan Jones, Capsule Reviews, #33, November 1980; William A. Barton, “Terrorists in Traveller,” #46, December 1981; Dan Perez, “Competitive Citizens,” #70, July/August 1984, pp. 28–29.
 - Stargazer (Michael Wolf), ["Interview with Marc Miller,"](https://stargazersworld.com/2017/05/15/interview-with-marc-miller/) _Stargazer's World_, May 15, 2017.
 - Stargazer, ["Retro review: Traveller,"](https://stargazersworld.com/2008/12/18/retro-review-traveller/) _Stargazer's World_, December 18, 2008, and its comments.
 - James Maliszewski, ["Traveller Distinctives: Character Generation,"](https://grognardia.blogspot.com/2025/04/traveller-distinctives-character.html) _Grognardia_, April 21, 2025, and its comments.
