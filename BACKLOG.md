@@ -7,6 +7,7 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [x] **Collecting Traveller** (`collecting-traveller`): How I came to own a Traveller collection without meaning to, and the times I tried to let it go.
 - [x] **Traveller for the Mid-Twenty-First Century** (`traveller-for-the-mid-twenty-first-century`): Reimagining Traveller's 1977 assumptions from where we stand now.
 - [x] **Death in Character Generation** (`death-in-character-generation`): The 1977 rules can kill a character before play begins; what we do with that at the table.
+- [ ] **Rolling the Adventure** (`rolling-the-adventure`): Books 2 and 3 print no adventures, only tables: patrons, rumors, legal and animal encounters, ships met in space; how the dice set the scene and the referee improvises the rest.
 - [ ] **Services: Navy** (`service-navy`): The services series: the Navy as Book 1 draws it, and what that career brings to the table.
 - [ ] **Services: Marines** (`service-marines`): The services series: the Marines as Book 1 draws it, and what that career brings to the table.
 - [ ] **Services: Army** (`service-army`): The services series: the Army as Book 1 draws it, and what that career brings to the table.
@@ -15,7 +16,6 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Services: Other** (`service-other`): The services series: Other, Book 1's catch-all service as Book 1 draws it, and what that career brings to the table.
 - [ ] **Mustering Out** (`mustering-out`): What a career leaves a character with, and why it is so often a low passage, a blade, or a gun.
 - [ ] **Non-Player Characters** (`non-player-characters`): Book 1 gives non-player characters a short section and a warning about loyalty; what a referee does with them.
-- [ ] **Rolling the Adventure** (`rolling-the-adventure`): Books 2 and 3 print no adventures, only tables: patrons, rumors, legal and animal encounters, ships met in space; how the dice set the scene and the referee improvises the rest.
 - [ ] **Players and Crews** (`players-and-crews`): Who sits at the table and who sits at the controls: making a crew from a group of players.
 - [ ] **The Shape of Jump** (`the-shape-of-jump`): How Book 2's jump drive, a week in the void per jump, sets the pace of a 1977 campaign.
 - [ ] **A Subsector from Book 3** (`a-subsector-from-book-3`): Rolling a subsector by the 1977 Worlds chapter, hex by hex, and reading what the dice made.
