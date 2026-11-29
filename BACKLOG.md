@@ -53,6 +53,7 @@ The library after Books 1–3, in publication order, and how the referee's prepa
 
 - [ ] **From Tables to Scripts** (`from-tables-to-scripts`): From 1979 on, the Imperium's supplements and adventures moved the referee's preparation onto the printed page, from _The Kinunir_ and _76 Patrons_ to _The Traveller Adventure_; what each step gained and what it cost the improvising referee.
 - [ ] **Amber Zones** (`amber-zones`): The _Journal of the Travellers' Aid Society_'s short scenarios: a page of situation and a handful of outcomes, halfway between the dice and a script.
+- [ ] **Passed On** (`passed-on`): The GDW books, supplements, and adventures this notebook leaves out, or takes only in part, because they replace a 1977 rule or exist to deliver the Third Imperium; what each would have changed.
 - [ ] **Book 4: Mercenary** (`gdw-book-4-mercenary`): The GDW library: Book 4, Mercenary. Its tickets, a patron’s job written as a contract, and its gear fit a 1977 table; its advanced character generation, which replaces Book 1’s terms for the Army and Marines, does not.
 - [ ] **Supplement 1: 1001 Characters** (`gdw-supplement-1-1001-characters`): The GDW library: Supplement 1, 1001 Characters, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 2: Animal Encounters** (`gdw-supplement-2-animal-encounters`): The GDW library: Supplement 2, Animal Encounters, and what it brings to a Classic Traveller table.
