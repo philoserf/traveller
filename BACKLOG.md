@@ -2,12 +2,25 @@
 
 The posts planned for the site, in order. A post becomes real only when drafting begins: `task new:post -- <slug>` with the slug given here, and its box is ticked. It gets its date when it is ready to go live, and its line comes out once it is live.
 
+## How I came to it
+
+Before the books: the wargames, the dice, and the shelf.
+
 - [x] **Cardboard and Hexagons** (`cardboard-and-hexagons`): Afrika Korps in 1976, the Avalon Hill and GDW wargames that followed, and why Traveller is the one that stuck.
 - [x] **Chainmail and the Little Brown Books** (`chainmail-and-original-dnd`): A very short, very enjoyable time with original Dungeons & Dragons, Chainmail and borrowed lead armies, and GDW’s En Garde!
 - [x] **Collecting Traveller** (`collecting-traveller`): How I came to own a Traveller collection without meaning to, and the times I tried to let it go.
+
+## Reading 1977
+
+What the 1977 books assume, and what they ask of the referee.
+
 - [x] **Traveller for the Mid-Twenty-First Century** (`traveller-for-the-mid-twenty-first-century`): Reimagining Traveller's 1977 assumptions from where we stand now.
 - [x] **Death in Character Generation** (`death-in-character-generation`): The 1977 rules can kill a character before play begins; what we do with that at the table.
 - [ ] **Rolling the Adventure** (`rolling-the-adventure`): Books 2 and 3 print no adventures, only tables: patrons, rumors, legal and animal encounters, ships met in space; how the dice set the scene and the referee improvises the rest.
+
+## Book 1: the characters
+
+- [ ] **Book 1: Characters and Combat** (`gdw-book-1-characters-and-combat`): The GDW library: Book 1, Characters and Combat, and what it brings to a Classic Traveller table.
 - [ ] **Services: Navy** (`service-navy`): The services series: the Navy as Book 1 draws it, and what that career brings to the table.
 - [ ] **Services: Marines** (`service-marines`): The services series: the Marines as Book 1 draws it, and what that career brings to the table.
 - [ ] **Services: Army** (`service-army`): The services series: the Army as Book 1 draws it, and what that career brings to the table.
@@ -17,28 +30,29 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Mustering Out** (`mustering-out`): What a career leaves a character with, and why it is so often a low passage, a blade, or a gun.
 - [ ] **Non-Player Characters** (`non-player-characters`): Book 1 gives non-player characters a short section and a warning about loyalty; what a referee does with them.
 - [ ] **Players and Crews** (`players-and-crews`): Who sits at the table and who sits at the controls: making a crew from a group of players.
+
+## Book 2: the ship
+
+- [ ] **Book 2: Starships** (`gdw-book-2-starships`): The GDW library: Book 2, Starships, and what it brings to a Classic Traveller table.
 - [ ] **The Shape of Jump** (`the-shape-of-jump`): How Book 2's jump drive, a week in the void per jump, sets the pace of a 1977 campaign.
+
+## Book 3: the worlds
+
+- [ ] **Book 3: Worlds and Adventures** (`gdw-book-3-worlds-and-adventures`): The GDW library: Book 3, Worlds and Adventures, and what it brings to a Classic Traveller table.
 - [ ] **A Subsector from Book 3** (`a-subsector-from-book-3`): Rolling a subsector by the 1977 Worlds chapter, hex by hex, and reading what the dice made.
 - [ ] **A Planet** (`a-planet`): One world, rolled by Book 3 and written up for play.
 - [ ] **Space Lanes: Trade and Communication** (`space-lanes`): Book 3's jump routes, the commercial space lanes between worlds, and how trade and news move along them.
+
+## At my table
+
 - [ ] **House Rules** (`house-rules`): The rules I play by that the books don't print, and why each one earned its place.
+
+## What GDW printed next
+
+The library after Books 1–3, in publication order, and how the referee's preparation moved onto the page.
+
 - [ ] **From Tables to Scripts** (`from-tables-to-scripts`): From 1979 on, the Imperium's supplements and adventures moved the referee's preparation onto the printed page, from _The Kinunir_ and _76 Patrons_ to _The Traveller Adventure_; what each step gained and what it cost the improvising referee.
 - [ ] **Amber Zones** (`amber-zones`): The _Journal of the Travellers' Aid Society_'s short scenarios: a page of situation and a handful of outcomes, halfway between the dice and a script.
-- [ ] **The Trove Beneath the Bridge** (`the-trove-beneath-the-bridge`): Digest Group Publications, who holds the rights to its work now, and why the quality of that work makes the question matter. Sources: _Joe Fugate’s Answers About DGP and Traveller_ (Reference folder), p. 36 on how Roger Sanger got the rights, p. 44 on who owns the artwork.
-- [ ] **Heroes of Early Internet Fandom** (`heroes-of-early-internet-fandom`): The people who built Traveller's first home online, around the mailing list.
-- [ ] **The Torch Bearers of Our Time** (`the-torch-bearers-of-our-time`): Who keeps Classic Traveller alive today, and how they carry it forward.
-- [ ] **Editions: Classic Traveller (1977)** (`edition-classic-traveller`): The editions series: what Classic Traveller kept from 1977, and what it changed.
-- [ ] **Editions: MegaTraveller (1987)** (`edition-megatraveller`): The editions series: what MegaTraveller kept from 1977, and what it changed.
-- [ ] **Editions: Traveller: The New Era (1993)** (`edition-the-new-era`): The editions series: what The New Era kept from 1977, and what it changed.
-- [ ] **Editions: Marc Miller’s Traveller (T4, 1996)** (`edition-t4`): The editions series: what T4 kept from 1977, and what it changed.
-- [ ] **Editions: GURPS Traveller (1998)** (`edition-gurps-traveller`): The editions series: what GURPS Traveller kept from 1977, and what it changed.
-- [ ] **Editions: Traveller20 (2002)** (`edition-traveller20`): The editions series: what Traveller20 kept from 1977, and what it changed.
-- [ ] **Editions: Mongoose Traveller, First Edition (2008)** (`edition-mongoose-first-edition`): The editions series: what Mongoose Traveller's first edition kept from 1977, and what it changed.
-- [ ] **Editions: Traveller5 (2019)** (`edition-traveller5`): The editions series: what Traveller5 kept from 1977, and what it changed.
-- [ ] **Editions: Mongoose Traveller, Second Edition (2016)** (`edition-mongoose-second-edition`): The editions series: what Mongoose Traveller's second edition kept from 1977, and what it changed.
-- [ ] **Book 1: Characters and Combat** (`gdw-book-1-characters-and-combat`): The GDW library: Book 1, Characters and Combat, and what it brings to a Classic Traveller table.
-- [ ] **Book 2: Starships** (`gdw-book-2-starships`): The GDW library: Book 2, Starships, and what it brings to a Classic Traveller table.
-- [ ] **Book 3: Worlds and Adventures** (`gdw-book-3-worlds-and-adventures`): The GDW library: Book 3, Worlds and Adventures, and what it brings to a Classic Traveller table.
 - [ ] **Book 4: Mercenary** (`gdw-book-4-mercenary`): The GDW library: Book 4, Mercenary. Its tickets, a patron’s job written as a contract, and its gear fit a 1977 table; its advanced character generation, which replaces Book 1’s terms for the Army and Marines, does not.
 - [ ] **Supplement 1: 1001 Characters** (`gdw-supplement-1-1001-characters`): The GDW library: Supplement 1, 1001 Characters, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 2: Animal Encounters** (`gdw-supplement-2-animal-encounters`): The GDW library: Supplement 2, Animal Encounters, and what it brings to a Classic Traveller table.
@@ -73,4 +87,42 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Special Supplement 3: Missiles in Traveller** (`gdw-special-supplement-3-missiles-in-traveller`): The GDW library: Special Supplement 3, Missiles in Traveller, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 10: Safari Ship** (`gdw-adventure-10-safari-ship`): The GDW library: Adventure 10, Safari Ship, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 13: Signal GK** (`gdw-adventure-13-signal-gk`): The GDW library: Adventure 13, Signal GK, and what it brings to a Classic Traveller table.
+
+## The editions
+
+Each edition, by year, measured against 1977, and the shelf that holds them.
+
+- [ ] **Editions: Classic Traveller (1977)** (`edition-classic-traveller`): The editions series: what Classic Traveller kept from 1977, and what it changed.
+- [ ] **Editions: MegaTraveller (1987)** (`edition-megatraveller`): The editions series: what MegaTraveller kept from 1977, and what it changed.
+- [ ] **Editions: Traveller: The New Era (1993)** (`edition-the-new-era`): The editions series: what The New Era kept from 1977, and what it changed.
+- [ ] **Editions: Marc Miller’s Traveller (T4, 1996)** (`edition-t4`): The editions series: what T4 kept from 1977, and what it changed.
+- [ ] **Editions: GURPS Traveller (1998)** (`edition-gurps-traveller`): The editions series: what GURPS Traveller kept from 1977, and what it changed.
+- [ ] **Editions: Traveller20 (2002)** (`edition-traveller20`): The editions series: what Traveller20 kept from 1977, and what it changed.
+- [ ] **Editions: Mongoose Traveller, First Edition (2008)** (`edition-mongoose-first-edition`): The editions series: what Mongoose Traveller's first edition kept from 1977, and what it changed.
+- [ ] **Editions: Mongoose Traveller, Second Edition (2016)** (`edition-mongoose-second-edition`): The editions series: what Mongoose Traveller's second edition kept from 1977, and what it changed.
+- [ ] **Editions: Traveller5 (2019)** (`edition-traveller5`): The editions series: what Traveller5 kept from 1977, and what it changed.
 - [ ] **The Collection** (`the-collection`): The books, boxes, and supplements on the shelf, edition by edition.
+
+## The people
+
+Who carried the game from GDW to now.
+
+- [ ] **The Trove Beneath the Bridge** (`the-trove-beneath-the-bridge`): Digest Group Publications, who holds the rights to its work now, and why the quality of that work makes the question matter. Sources: _Joe Fugate’s Answers About DGP and Traveller_ (Reference folder), p. 36 on how Roger Sanger got the rights, p. 44 on who owns the artwork.
+- [ ] **Heroes of Early Internet Fandom** (`heroes-of-early-internet-fandom`): The people who built Traveller's first home online, around the mailing list.
+- [ ] **The Torch Bearers of Our Time** (`the-torch-bearers-of-our-time`): Who keeps Classic Traveller alive today, and how they carry it forward.
+
+## Passed on
+
+GDW titles the site leaves out, because each replaces a 1977 rule or exists to deliver the Third Imperium. Titles kept in part carry their note in the list above.
+
+- **Book 5: High Guard**: its ship design and fleet combat replace Book 2's.
+- **Book 7: Merchant Prince**: its trade system replaces Book 2's.
+- **Book 8: Robots**: a subject the 1977 books leave alone, from years past them.
+- **Supplement 5: Lightning Class Cruisers**: Imperial frontier cruisers built under High Guard.
+- **Supplement 8: Library Data (A–M)** and **Supplement 11: Library Data (N–Z)**: the Third Imperium's encyclopedia.
+- **Supplement 9: Fighting Ships**: Imperial Navy designs built under High Guard.
+- **Supplement 10: The Solomani Rim**: the sector that holds Terra, with the Imperium's background on it.
+- **Special Supplement 1: Merchant Prince**: Book 7's precursor, advanced character generation in Mercenary's format.
+- **Adventure 5: Trillion Credit Squadron**: a fleet built under High Guard.
+- **Adventure 6: Expedition to Zhodane**: a wartime mission into the Zhodani Consulate.
+- **Adventure 12: Secret of the Ancients**: the reveal of the Ancients, settling one of the setting's open mysteries.
