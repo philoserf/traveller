@@ -39,14 +39,12 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Book 1: Characters and Combat** (`gdw-book-1-characters-and-combat`): The GDW library: Book 1, Characters and Combat, and what it brings to a Classic Traveller table.
 - [ ] **Book 2: Starships** (`gdw-book-2-starships`): The GDW library: Book 2, Starships, and what it brings to a Classic Traveller table.
 - [ ] **Book 3: Worlds and Adventures** (`gdw-book-3-worlds-and-adventures`): The GDW library: Book 3, Worlds and Adventures, and what it brings to a Classic Traveller table.
-- [ ] **Book 4: Mercenary** (`gdw-book-4-mercenary`): The GDW library: Book 4, Mercenary, and what it brings to a Classic Traveller table.
+- [ ] **Book 4: Mercenary** (`gdw-book-4-mercenary`): The GDW library: Book 4, Mercenary. Its tickets, a patron’s job written as a contract, and its gear fit a 1977 table; its advanced character generation, which replaces Book 1’s terms for the Army and Marines, does not.
 - [ ] **Supplement 1: 1001 Characters** (`gdw-supplement-1-1001-characters`): The GDW library: Supplement 1, 1001 Characters, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 2: Animal Encounters** (`gdw-supplement-2-animal-encounters`): The GDW library: Supplement 2, Animal Encounters, and what it brings to a Classic Traveller table.
-- [ ] **Supplement 3: The Spinward Marches** (`gdw-supplement-3-the-spinward-marches`): The GDW library: Supplement 3, The Spinward Marches, and what it brings to a Classic Traveller table.
+- [ ] **Supplement 3: The Spinward Marches** (`gdw-supplement-3-the-spinward-marches`): The GDW library: Supplement 3, The Spinward Marches. Its maps and world lists, a sector rolled in Book 3’s form, fit a 1977 table to read or borrow from; the Imperium and its borders laid over them do not.
 - [ ] **Supplement 4: Citizens of the Imperium** (`gdw-supplement-4-citizens-of-the-imperium`): The GDW library: Supplement 4, Citizens of the Imperium, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 1: The Kinunir** (`gdw-adventure-1-the-kinunir`): The GDW library: Adventure 1, The Kinunir, and what it brings to a Classic Traveller table.
-- [ ] **Book 5: High Guard** (`gdw-book-5-high-guard`): The GDW library: Book 5, High Guard, and what it brings to a Classic Traveller table.
-- [ ] **Supplement 5: Lightning Class Cruisers** (`gdw-supplement-5-lightning-class-cruisers`): The GDW library: Supplement 5, Lightning Class Cruisers, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 6: 76 Patrons** (`gdw-supplement-6-76-patrons`): The GDW library: Supplement 6, 76 Patrons, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 7: Traders & Gunboats** (`gdw-supplement-7-traders-and-gunboats`): The GDW library: Supplement 7, Traders & Gunboats, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 2: Research Station Gamma** (`gdw-adventure-2-research-station-gamma`): The GDW library: Adventure 2, Research Station Gamma, and what it brings to a Classic Traveller table.
@@ -55,8 +53,6 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Double Adventure 1: Shadows / Annic Nova** (`gdw-double-adventure-1-shadows-annic-nova`): The GDW library: Double Adventure 1, Shadows and Annic Nova, and what it brings to a Classic Traveller table.
 - [ ] **Double Adventure 2: Mission on Mithril / Across the Bright Face** (`gdw-double-adventure-2-mission-on-mithril-across-the-bright-face`): The GDW library: Double Adventure 2, Mission on Mithril and Across the Bright Face, and what it brings to a Classic Traveller table.
 - [ ] **Book 0: Introduction to Traveller** (`gdw-book-0-introduction-to-traveller`): The GDW library: Book 0, Introduction to Traveller, and what it brings to a Classic Traveller table.
-- [ ] **Supplement 8: Library Data (A–M)** (`gdw-supplement-8-library-data-a-m`): The GDW library: Supplement 8, Library Data (A–M), and what it brings to a Classic Traveller table.
-- [ ] **Supplement 9: Fighting Ships** (`gdw-supplement-9-fighting-ships`): The GDW library: Supplement 9, Fighting Ships, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 0: The Imperial Fringe** (`gdw-adventure-0-the-imperial-fringe`): The GDW library: Adventure 0, The Imperial Fringe, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 5: Trillion Credit Squadron** (`gdw-adventure-5-trillion-credit-squadron`): The GDW library: Adventure 5, Trillion Credit Squadron, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 6: Expedition to Zhodane** (`gdw-adventure-6-expedition-to-zhodane`): The GDW library: Adventure 6, Expedition to Zhodane, and what it brings to a Classic Traveller table.
@@ -65,16 +61,13 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Double Adventure 5: Chamax Plague / Horde** (`gdw-double-adventure-5-chamax-plague-horde`): The GDW library: Double Adventure 5, Chamax Plague and Horde, and what it brings to a Classic Traveller table.
 - [ ] **Understanding Traveller** (`gdw-understanding-traveller`): The GDW library: Understanding Traveller, and what it brings to a Classic Traveller table.
 - [ ] **The Traveller Book** (`gdw-the-traveller-book`): The GDW library: The Traveller Book, and what it brings to a Classic Traveller table.
-- [ ] **Supplement 10: The Solomani Rim** (`gdw-supplement-10-the-solomani-rim`): The GDW library: Supplement 10, The Solomani Rim, and what it brings to a Classic Traveller table.
-- [ ] **Supplement 11: Library Data (N–Z)** (`gdw-supplement-11-library-data-n-z`): The GDW library: Supplement 11, Library Data (N–Z), and what it brings to a Classic Traveller table.
-- [ ] **Special Supplement 1: Merchant Prince** (`gdw-special-supplement-1-merchant-prince`): The GDW library: Special Supplement 1, Merchant Prince, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 7: Broadsword** (`gdw-adventure-7-broadsword`): The GDW library: Adventure 7, Broadsword, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 8: Prison Planet** (`gdw-adventure-8-prison-planet`): The GDW library: Adventure 8, Prison Planet, and what it brings to a Classic Traveller table.
 - [ ] **Double Adventure 6: Night of Conquest / Divine Intervention** (`gdw-double-adventure-6-night-of-conquest-divine-intervention`): The GDW library: Double Adventure 6, Night of Conquest and Divine Intervention, and what it brings to a Classic Traveller table.
-- [ ] **Book 6: Scouts** (`gdw-book-6-scouts`): The GDW library: Book 6, Scouts, and what it brings to a Classic Traveller table.
+- [ ] **Book 6: Scouts** (`gdw-book-6-scouts`): The GDW library: Book 6, Scouts. Its star system generation, built outward from Book 3’s main world, fits a 1977 table as an optional layer; its advanced character generation and the Imperial Scout Service’s organization do not.
 - [ ] **Starter Traveller** (`gdw-starter-traveller`): The GDW library: Starter Traveller, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 12: Forms & Charts** (`gdw-supplement-12-forms-and-charts`): The GDW library: Supplement 12, Forms & Charts, and what it brings to a Classic Traveller table.
-- [ ] **Supplement 13: Veterans** (`gdw-supplement-13-veterans`): The GDW library: Supplement 13, Veterans, and what it brings to a Classic Traveller table.
+- [ ] **Supplement 13: Veterans** (`gdw-supplement-13-veterans`): The GDW library: Supplement 13, Veterans. Its device of a resume for the players and the true record for the referee fits a 1977 table for hiring crew; its characters, made by Book 4’s advanced character generation, do not.
 - [ ] **Special Supplement 2: Exotic Atmospheres** (`gdw-special-supplement-2-exotic-atmospheres`): The GDW library: Special Supplement 2, Exotic Atmospheres, and what it brings to a Classic Traveller table.
 - [ ] **The Traveller Adventure** (`gdw-the-traveller-adventure`): The GDW library: The Traveller Adventure, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 9: Nomads of the World Ocean** (`gdw-adventure-9-nomads-of-the-world-ocean`): The GDW library: Adventure 9, Nomads of the World Ocean, and what it brings to a Classic Traveller table.
@@ -82,7 +75,5 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Special Supplement 3: Missiles in Traveller** (`gdw-special-supplement-3-missiles-in-traveller`): The GDW library: Special Supplement 3, Missiles in Traveller, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 10: Safari Ship** (`gdw-adventure-10-safari-ship`): The GDW library: Adventure 10, Safari Ship, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 12: Secret of the Ancients** (`gdw-adventure-12-secret-of-the-ancients`): The GDW library: Adventure 12, Secret of the Ancients, and what it brings to a Classic Traveller table.
-- [ ] **Book 7: Merchant Prince** (`gdw-book-7-merchant-prince`): The GDW library: Book 7, Merchant Prince, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 13: Signal GK** (`gdw-adventure-13-signal-gk`): The GDW library: Adventure 13, Signal GK, and what it brings to a Classic Traveller table.
-- [ ] **Book 8: Robots** (`gdw-book-8-robots`): The GDW library: Book 8, Robots, and what it brings to a Classic Traveller table.
 - [ ] **The Collection** (`the-collection`): The books, boxes, and supplements on the shelf, edition by edition.
