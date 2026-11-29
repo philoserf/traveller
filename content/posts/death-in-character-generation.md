@@ -97,7 +97,7 @@ draft: true
    The editions after it, one line each:
    - _Traveller: The New Era_ (1993) has no survival throw; a continuation roll at the end of each term decides when the career ends.
    - Mongoose Traveller (2008, and the 2016 and 2022 second edition) sends a failed survival roll to the Mishap table and out of the career (2022 _Core Rulebook_, p. 18): "If you fail this roll, you must immediately roll on the Mishap table for the career. This mishap will force you to leave the career immediately unless otherwise stated."
-   - _Traveller5_ (2013) puts death back, by arithmetic (Book 1, p. 69): "Dying During Character Generation. If the Controlling Characteristic is reduced to zero or less, the Character is dead (and all efforts in this particular character creation process are lost)."
+   - _Traveller5_ (2019) puts death back, by arithmetic (Book 1, p. 69): "Dying During Character Generation. If the Controlling Characteristic is reduced to zero or less, the Character is dead (and all efforts in this particular character creation process are lost)."
    - The Cepheus Engine SRD, the open-license rebuild of Mongoose's first edition, puts death back as the default: "If you fail this roll, your character is dead, and you must create a new one." The mishap table is its optional rule.
    - Not checked against the books: T4 (1996), _GURPS Traveller_ (1998), and Traveller20 (2002). A 2012 forum summary says T4 and T20 default to leaving the service, and GURPS has no prior-service system.
 
@@ -144,7 +144,7 @@ Next week teaser, in the house pattern: _Rolling the Adventure_, where Books 2 a
 - Marc W. Miller, “Character Generation System Design,” [_Journal of the Travellers' Aid Society_ #15](https://archive.org/details/traveller-jtas-15-scan-600), Game Designers' Workshop, 1983, pp. 27 and 30.
 - _MegaTraveller Players' Manual_, Game Designers' Workshop, 1987.
 - _Traveller: The New Era_, Game Designers' Workshop, 1993.
-- _Traveller5_, Book 1, Far Future Enterprises, 2013.
+- _Traveller5_, Book 1, Far Future Enterprises, 2019.
 - _Traveller Core Rulebook_, Mongoose Publishing, 2022 update.
 - [_Cepheus Engine SRD_](https://github.com/orffen/cepheus-srd/blob/master/src/book1/character-creation.md), “Survival.”
 - Forrest Johnson, Capsule Reviews, _The Space Gamer_ #28, May/June 1980; Stefan Jones, Capsule Reviews, #33, November 1980; William A. Barton, “Terrorists in Traveller,” #46, December 1981; Dan Perez, “Competitive Citizens,” #70, July/August 1984, pp. 28–29.

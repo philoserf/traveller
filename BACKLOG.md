@@ -34,7 +34,7 @@ The posts planned for the site, in order. A post becomes real only when drafting
 - [ ] **Editions: GURPS Traveller (1998)** (`edition-gurps-traveller`): The editions series: what GURPS Traveller kept from 1977, and what it changed.
 - [ ] **Editions: Traveller20 (2002)** (`edition-traveller20`): The editions series: what Traveller20 kept from 1977, and what it changed.
 - [ ] **Editions: Mongoose Traveller, First Edition (2008)** (`edition-mongoose-first-edition`): The editions series: what Mongoose Traveller's first edition kept from 1977, and what it changed.
-- [ ] **Editions: Traveller5 (2013)** (`edition-traveller5`): The editions series: what Traveller5 kept from 1977, and what it changed.
+- [ ] **Editions: Traveller5 (2019)** (`edition-traveller5`): The editions series: what Traveller5 kept from 1977, and what it changed.
 - [ ] **Editions: Mongoose Traveller, Second Edition (2016)** (`edition-mongoose-second-edition`): The editions series: what Mongoose Traveller's second edition kept from 1977, and what it changed.
 - [ ] **Book 1: Characters and Combat** (`gdw-book-1-characters-and-combat`): The GDW library: Book 1, Characters and Combat, and what it brings to a Classic Traveller table.
 - [ ] **Book 2: Starships** (`gdw-book-2-starships`): The GDW library: Book 2, Starships, and what it brings to a Classic Traveller table.
