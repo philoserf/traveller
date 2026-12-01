@@ -15,6 +15,7 @@ Before the books: the wargames, the dice, and the shelf.
 What the 1977 books assume, and what they ask of the referee.
 
 - [x] **Traveller for the Mid-Twenty-First Century** (`traveller-for-the-mid-twenty-first-century`): Reimagining Traveller's 1977 assumptions from where we stand now.
+- [x] **Maret Saul Ondra on Jump Space and Losing Place** (`maret-saul-ondra`): An interlude of fiction set in the Official Traveller Universe. A free trader's crewman, home after thirty-four years, on jump space and losing place.
 - [x] **Death in Character Generation** (`death-in-character-generation`): The 1977 rules can kill a character before play begins; what we do with that at the table.
 - [ ] **Rolling the Adventure** (`rolling-the-adventure`): Books 2 and 3 print no adventures, only tables: patrons, rumors, legal and animal encounters, ships met in space; how the dice set the scene and the referee improvises the rest.
 
