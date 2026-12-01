@@ -56,10 +56,12 @@ The library after Books 1–3, in publication order, and how the referee's prepa
 - [ ] **Passed On** (`passed-on`): The GDW books, supplements, and adventures this notebook leaves out, or takes only in part, because they replace a 1977 rule or exist to deliver the Third Imperium; what each would have changed.
 - [ ] **Book 4: Mercenary** (`gdw-book-4-mercenary`): The GDW library: Book 4, Mercenary. Its tickets, a patron’s job written as a contract, and its gear fit a 1977 table; its advanced character generation, which replaces Book 1’s terms for the Army and Marines, does not.
 - [ ] **Supplement 1: 1001 Characters** (`gdw-supplement-1-1001-characters`): The GDW library: Supplement 1, 1001 Characters, and what it brings to a Classic Traveller table.
+- [ ] **Mayday** (`gdw-mayday`): The GDW library: Mayday, the boxed game of starship combat on a hex map, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 2: Animal Encounters** (`gdw-supplement-2-animal-encounters`): The GDW library: Supplement 2, Animal Encounters, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 3: The Spinward Marches** (`gdw-supplement-3-the-spinward-marches`): The GDW library: Supplement 3, The Spinward Marches. Its maps and world lists, a sector rolled in Book 3’s form, fit a 1977 table to read or borrow from; the Imperium and its borders laid over them do not.
 - [ ] **Supplement 4: Citizens of the Imperium** (`gdw-supplement-4-citizens-of-the-imperium`): The GDW library: Supplement 4, Citizens of the Imperium, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 1: The Kinunir** (`gdw-adventure-1-the-kinunir`): The GDW library: Adventure 1, The Kinunir, and what it brings to a Classic Traveller table.
+- [ ] **Snapshot** (`gdw-snapshot`): The GDW library: Snapshot, the boxed game of close combat aboard starships, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 6: 76 Patrons** (`gdw-supplement-6-76-patrons`): The GDW library: Supplement 6, 76 Patrons, and what it brings to a Classic Traveller table.
 - [ ] **Supplement 7: Traders & Gunboats** (`gdw-supplement-7-traders-and-gunboats`): The GDW library: Supplement 7, Traders & Gunboats, and what it brings to a Classic Traveller table.
 - [ ] **Adventure 2: Research Station Gamma** (`gdw-adventure-2-research-station-gamma`): The GDW library: Adventure 2, Research Station Gamma, and what it brings to a Classic Traveller table.
