@@ -1,6 +1,6 @@
 {
   "name": "traveller",
-  "compatibility_date": "2026-10-12",
+  "compatibility_date": "2026-12-01",
   // Runs before every deploy, on a Mac or in Workers Builds. build.sh is the
   // whole build and says why each step is there.
   "build": {
