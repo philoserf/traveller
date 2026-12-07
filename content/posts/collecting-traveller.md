@@ -18,7 +18,7 @@ The second time I cast it off, I was marching toward midlife, and I lost what co
 
 It came back anyway, the same way it had the first time, and grew to hold most editions of the game. My name is among the playtesters of _The Traveller’s Handbook_, the core book of QuikLink’s _Traveller20_ in 2002. I had no love for d20, but I wanted Traveller in active print.
 
-I only saw how far it had come when I sorted those shelves in the Midwest.
+I saw how far it had come only when I sorted those shelves in the Midwest.
 
 ---
 

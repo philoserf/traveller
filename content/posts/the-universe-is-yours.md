@@ -6,7 +6,7 @@ date: 2026-11-16
 
 ## What the 1977 books leave out
 
-The three books Game Designers' Workshop published in 1977 (_Characters and Combat_, _Starships_, and _Worlds and Adventures_) contain no setting. Neither word, Imperium nor Imperial, appears anywhere in the three. There is no map of charted space, no history, no named empire, no capital. Book 1 explains how to roll a character, Book 2 how to build and fly a ship, Book 3 how to generate a subsector of worlds and the adventures on them. Where a setting would go, the books hand the job to the referee.
+The three books Game Designers' Workshop published in 1977 contain no setting. Neither word, Imperium nor Imperial, appears anywhere in the three. There is no map of charted space, no history, no named empire, no capital. Book 1, _Characters and Combat_, explains how to roll a character; Book 2, _Starships_, how to build and fly a ship; Book 3, _Worlds and Adventures_, how to generate a subsector of worlds and the adventures on them. Where a setting would go, the books hand the job to the referee.
 
 ## The referee as author
 
