@@ -1,6 +1,6 @@
 ---
 title: "The Universe Is Yours"
-description: "Books 1–3 ship with no setting: the referee builds the universe, and that is the game's first rule."
+description: "Books 1–3 ship with no setting: the referee builds the universe, and that is the game’s first rule."
 date: 2026-11-16
 ---
 
@@ -20,11 +20,15 @@ Marc Miller has said the same, more than once. In a 2004 interview with Anders B
 
 ## What changed when the Imperium arrived
 
-The setting came after, and Miller describes it growing out of play and publication rather than from a plan: "every time I supplied a detail, it needed a background," and "the answers became the Third Imperium." The supplements and adventures that followed placed Traveller in the Imperium's Spinward Marches, and what began as one referee's answers became the game's default universe, the one the community came to call the Official Traveller Universe.
+The setting came after, and Miller describes it growing out of play and publication rather than from a plan: "every time I supplied a detail, it needed a background," and "the answers became the Third Imperium." The supplements and adventures that followed placed Traveller in the Imperium's Spinward Marches, and what began as one referee's answers became the game's default universe.
 
 ## Other universes: the ATU conversation
 
-The community has its own vocabulary for this. The Traveller Wiki defines the OTU, the _Official Traveller Universe_, as "Traveller as published," and notes that because so many alternate timelines now exist, the term "now tends to refer to the original Third Imperium setting from the years (1100 to 1117)." An ATU, an _Alternate Traveller Universe_, is any setting that departs from it. GURPS Traveller is the best-known, branching from the official timeline shortly before 1116. Some ATUs share no history with the Imperium at all. The Clement Sector starts from Earth itself. John Watts and Matt Adams of Gypsy Knights Games (now Independence Games) first published it for Mongoose's first edition and later moved it to the Cepheus Engine. In 2210 a wormhole is found leading to the far side of the galaxy; in 2331 it collapses, stranding the colonies; play begins in 2342. Its authors had called it simply their "Alternative Traveller Universe" before giving it a name. And IMTU, _In My Traveller Universe_, names the oldest tradition of all: a referee's own customized setting and rules.
+The community has its own vocabulary for this. The Traveller Wiki defines the OTU, the _Official Traveller Universe_, as "Traveller as published," and notes that because so many alternate timelines now exist, the term "now tends to refer to the original Third Imperium setting from the years (1100 to 1117)." An ATU, an _Alternate Traveller Universe_, is any setting that departs from it. GURPS Traveller is the best-known, branching from the official timeline in 1116.
+
+Some ATUs share no history with the Imperium at all. The Clement Sector starts from Earth itself. John Watts and Matt Adams of Gypsy Knights Games (now Independence Games) first published it for Mongoose's first edition and later moved it to the Cepheus Engine. In 2210 a wormhole is found leading to the far side of the galaxy; in 2331 it collapses, stranding the colonies; play begins in 2342. Its authors had called it simply their "Alternative Traveller Universe" before giving it a name.
+
+And IMTU, _In My Traveller Universe_, names the oldest tradition of all: a referee's own customized setting and rules.
 
 Seen from 1977, IMTU is not a deviation. It is where the game began.
 

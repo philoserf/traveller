@@ -1,6 +1,6 @@
 ---
 title: "Maret Saul Ondra on Jump Space and Losing Place"
-description: "Fiction set in the Official Traveller Universe: a free trader's crewman, home after thirty-four years, on jump space as a placeless nowhere and jump sickness as grief for here."
+description: "Fiction set in the Official Traveller Universe: a free trader’s crewman, home after thirty-four years, on jump space as a placeless nowhere and jump sickness as grief for here."
 date: 2026-12-28
 ---
 
@@ -12,7 +12,7 @@ You've been asking me since the day I came down the ramp and set foot on _this_ 
 
 I'll tell you about the stars. But not the way you think.
 
-I grew up here, which means I grew up pagan. Not in the way the Imperial sociologists mean when they catalog us—Sorel, religious practices, note: animist-agrarian syncretism, pre-industrial substrate, see also: backwater—but in the real way. In the way that means I knew the land. I knew that the Western Draws flooded in long-autumn when the glacial runoff hit the Parem basin, and that the flooding left behind a silt so fine and so dark it looked like someone had spread carbon paper over the bottomland, and that this silt was why the grav-grain grew a full two weeks ahead of anywhere else in the canton. I knew the wind. The hot katabatic wind we call the Dekem that comes off the Saur Highlands in the dry months and makes the livestock pace in circles and makes people mean—I could feel the Dekem three hours before it arrived, a tightness in the air, a change in the color of the sky from blue to a faintly bruised yellow. This is not superstition. This is what happens when you don't leave.
+I grew up here, which means I grew up pagan. Not in the way the Imperial sociologists mean when they catalog us—Sorel, religious practices, note: animist-agrarian syncretism, pre-industrial substrate, see also: backwater—but in the real way. In the way that means I knew the land. I knew that the Western Draws flooded in long-autumn when the glacial runoff hit the Parem basin, and that the flooding left behind a silt so fine and so dark it looked like someone had spread carbon paper over the bottomland, and that this silt was why the grav-grain grew a full two weeks ahead of anywhere else in the canton. I knew the wind. The hot katabatic wind we call the Dekem that comes off the Saur Highlands in the dry months and makes the livestock pace in circles and makes people mean—I could feel the Dekem three hours before it arrived, a tightness in the air, a change in the color of the sky from blue to a faintly bruised yellow. That is what happens when you don't leave.
 
 I knew the stars too, but only as a ceiling. A decorated ceiling, beautiful, fixed. The constellations here don't match any Imperial standard catalog because Sorel's position in the Marches gives us a sky that's ours alone, and my grandmother named them: the Plow-Chain, the River's Jaw, the Baby. I could navigate by the Baby's left foot to the nearest half-degree. The stars were furniture. Permanent, useful, known.
 
@@ -52,13 +52,13 @@ You want to know about the places.
 
 I've stood on seventeen worlds. I've breathed air that wasn't Sorel air, that tasted of methane or salt or the strange alkaline sweetness of a biosphere that evolved without flowering plants. I've watched a sunrise on Efate that took forty minutes because the thin, cold air was so full of ice crystals that the light had to negotiate every inch of its entry, turning the sky through colors I can't describe because Galanglic doesn't have the words and neither does our tongue. I've seen the ruins on Tenalphi, the old Ancients site, where the stones are fused into glass and the glass has been growing a lichen for three hundred thousand years, and the lichen has a color that is not green and not gray but the exact midpoint between patience and stone.
 
-I've been to places that were places so hard, so emphatically themselves, that standing in them felt like being spoken to in a language I didn't know but could almost—_almost_—parse. The methane seas of a gas giant's moon, where the liquid moved with a viscosity somewhere between water and oil and made waves you could watch for an hour without seeing the same shape twice. The deep desert on Jae Tellona, where the wind had carved the sandstone into forms that looked designed, that looked _meant_, but were just what happens when wind and stone have a conversation for a million years with no one listening.
+I've been to places that were places so hard, so emphatically themselves, that standing in them felt like being spoken to in a language I didn't know but could almost—_almost_—parse. The methane seas of a gas giant's moon, where the liquid ran thinner than water and made waves you could watch for an hour without seeing the same shape twice. The deep desert on Jae Tellona, where the wind had carved the sandstone into forms that looked designed, that looked _meant_, but were just what happens when wind and stone have a conversation for a million years with no one listening.
 
 These places were holy. Sacred in the way that Sorel is sacred, in the way that the Western Draws and the Dekem and the red clay are sacred. Because someone was standing in them and not looking away.
 
 But I couldn't stay.
 
-That's the price. The stars take you to a thousand holy places and never let you stay long enough for the holiness to become knowledge. You see the sunrise on Efate for two days and then you're back in jump, back in the nowhere-place, and the sunrise becomes a memory, and memory is not the same as the body-knowing that comes from seven years, thirty years, a lifetime of attention to one sky. I have seen things you cannot imagine and I know none of them the way I know the Dekem. Breadth is not depth. Awe is not intimacy. I have been awed for thirty-four years and I am very, very tired of it.
+That's the price. The stars take you to a thousand holy places and never let you stay long enough for the holiness to become knowledge. You see the sunrise on Efate for two days and then you're back in jump, back in the nowhere-place, and the sunrise becomes a memory, and memory is not the same as the body-knowing that comes from seven years, thirty years, a lifetime of attention to one sky. I have stood under seventeen skies and I know none of them the way I know the Dekem. Breadth is not depth. Awe is not intimacy. I have been awed for thirty-four years and I am very, very tired of it.
 
 So I came home.
 
@@ -70,7 +70,7 @@ Red clay. Red Sorel clay. The same clay I'd knelt in as a child, the same clay m
 
 They'd been for this. For the kneeling. For the return.
 
-Not because Sorel is better than Efate or Jae Tellona or the methane moon or any of the seventeen worlds I'd stood on. But because I am finite. I am one animal with one set of senses and one allotment of years, and I cannot attend to everything. The stars showed me that the sacred is everywhere—in every sky, on every ground, in every nowhere-place between. And showing me that it was everywhere taught me that I had to choose. Because everywhere is the same as nowhere to a creature that can only stand in one place at a time.
+Sorel is no better than Efate or Jae Tellona or the methane moon or any of the seventeen worlds I'd stood on. I am finite. I am one animal with one set of senses and one allotment of years, and I cannot attend to everything. The stars showed me that the sacred is everywhere—in every sky, on every ground, in every nowhere-place between. And showing me that it was everywhere taught me that I had to choose. Because everywhere is the same as nowhere to a creature that can only stand in one place at a time.
 
 I choose here.
 
@@ -90,4 +90,4 @@ I am saying my prayers.
 
 Do not interrupt me.
 
-_End of recording. Archival note: Maret Saul Ondra died at home in the long-autumn of 1105, during a Dekem windstorm, seated on the front porch of the family holding. Per local custom, interred in the red clay of the Western Draws. No Imperial marker was requested or placed._
+_End of recording. Archival note: Maret Saul Ondra died at home in the dry season of 1105, during a Dekem windstorm, seated on the front porch of the family holding. Per local custom, interred in the red clay of the Western Draws. No Imperial marker was requested or placed._

@@ -12,7 +12,7 @@ The booklets assumed you already owned _Chainmail_, Gary Gygax and Jeff Perren�
 
 _En Garde!_, GDW’s 1975 game of swordplay and society in seventeenth-century Paris, was an interlude. A fan of Dumas, I was thrilled to meet it, and played it a few times.
 
-Then an adult we played with brought out a massive Roman-era army in lead, and we fought the battles of that era across the table.
+Then an adult we played with brought out massive Roman-era armies in lead, and we fought the battles of that era across the table.
 
 The armies were grand, but the group storytelling of role-playing won, and by 1978, Traveller had taken the place of them all.
 
@@ -20,7 +20,7 @@ The Little Black Books kept the brown ones’ digest size and their referee buil
 
 ---
 
-Next week, _Collecting Traveller_: building a collection of the books, boxes, and supplements, and what to look for.
+Next week, _Collecting Traveller_: how I came to own a collection without meaning to, and the times I tried to let it go.
 
 ## Sources
 

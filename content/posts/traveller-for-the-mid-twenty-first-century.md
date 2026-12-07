@@ -113,7 +113,7 @@ Nation-states carried into space after a world war. The stutterwarp drive replac
 
 ### HOSTILE (Zozer Games)
 
-Retro-industrial frontier in the mold of _Alien_ and _Outland_: corporate exploitation, blue-collar crews, machinery rather than yachts. Travel is measured in parsecs per week instead of jumps. Its politics are modern, with corporations as the empire, but its technology stays _retro on purpose_, as an aesthetic. Dated technology works when the setting owns it as a style instead of passing it off as a forecast, which gives the AI call a fourth option.
+Retro-industrial frontier in the mold of _Alien_ and _Outland_: corporate exploitation, blue-collar crews, machinery rather than yachts. Travel is measured in parsecs per week instead of jumps. Its politics are modern, with corporations as the empire, but its technology stays _retro on purpose_, as an aesthetic. Dated technology works when the setting owns it as a style instead of passing it off as a forecast, which gives the AI call another option.
 
 ### Orbital 2100 (Zozer Games)
 
@@ -125,7 +125,7 @@ Every one of them keeps small crews, dangerous travel, and lifepath character ge
 
 ## A proposed setting from the three books
 
-The ATUs above mostly modernize by **subtraction**. Starting from 1977 makes subtraction unnecessary, because the three books never added the empire, the races, or the history. The rest follows from a few rules. The three books are the canon: what the 1977 rules state or imply stays, and nothing published later is binding. There is one new physical fact at most, and every other update is a reading of what the rules already contain. And every dated concept keeps its job; if an update stops a concept doing its job, the update loses.
+The ATUs above mostly modernize by **subtraction**. Starting from 1977 makes subtraction unnecessary, because the three books never added the empire, the races, or the history. The rest follows from a few rules. The three books are the canon: what the 1977 rules state or imply stays, and nothing published later is binding. There is one new physical fact at most, and every other update is a reading of what the rules already contain. And every dated concept keeps its job; if an update stops a concept from doing its job, the update loses.
 
 ### What stays
 
@@ -165,11 +165,11 @@ The price is small. Jump-space decoherence is one invented physical fact, and ev
 
 ### Why it’s still Traveller
 
-Every item on the "keep" list survives untouched, and the decoherence rule _strengthens_ two of them: crews matter, and the information lag now applies to minds as well as messages. A 1977 player would recognize the rules and the referee’s subsector. A 2026 player would recognize the worlds.
+Every item on the keep list survives untouched, and the decoherence rule _strengthens_ two of them: crews matter, and the information lag now applies to minds as well as messages. A 1977 player would recognize the rules and the referee’s subsector. A 2026 player would recognize the worlds.
 
 ---
 
-[In My Traveller Universe]({{< relref "in-my-traveller-universe" >}}) told how one referee’s universe grew; this post asks what that universe would look like built today. Next week, _Death in Character Generation_ takes up the keep list’s signature item: why the 1977 rules can kill a character before play begins, and what that does to the table.
+[In My Traveller Universe]({{< relref "in-my-traveller-universe" >}}) told how one referee’s universe grew; this post asks what that universe would look like built today. Next week, _Maret Saul Ondra on Jump Space and Losing Place_: fiction from the Spinward Marches, in which a free trader’s crewman comes home after thirty-four years.
 
 ## Sources
 

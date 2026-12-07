@@ -10,7 +10,7 @@ My grandfather had been part of the Allied effort across Africa, Italy, and Fran
 
 More Avalon Hill games followed over the years: _Battle of the Bulge_, _Anzio_, _PanzerBlitz_, _Tobruk_, _Wooden Ships & Iron Men_, and _Squad Leader_. Later came _TAC AIR_, built to teach the air-land tactics of the Army I was serving in.
 
-GDW’s games reached the table too. The company began as a wargame house in 1973. Its first game was _Drang Nach Osten!_, the start of the Europa series, and its first science fiction game, _Triplanetary_, appeared the same year. I played its _Harpoon_ and _Belter_, and two set in Traveller’s universe, _Mayday_ and _Snapshot_. _Third World War_ and its expansions filled a large table for weeks at a time.
+GDW’s games reached the table too. The company began as a wargame house in 1973. Its first game was _Drang Nach Osten!_, the start of the Europa series; its first science fiction game, _Triplanetary_, appeared the same year. I played its _Harpoon_ and _Belter_, and two set in Traveller’s universe, _Mayday_ and _Snapshot_. _Third World War_ and its expansions filled a large table for weeks at a time.
 
 Most of these games played the same way: cardboard counters on a hex map, settled with six-sided dice.
 
