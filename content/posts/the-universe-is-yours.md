@@ -1,6 +1,6 @@
 ---
-title: "The Universe Is Yours"
-description: "Books 1–3 ship with no setting: the referee builds the universe, and that is the game’s first rule."
+title: The Universe Is Yours
+description: "Books 1–3 ship with no setting: the referee builds the universe, and that is the game's first rule."
 date: 2026-11-16
 ---
 
@@ -48,7 +48,7 @@ So a single thread ties Far Home to the OTU: the same Terra, the same Vilani, on
 
 That is the stage. The next post walks it as one referee: the three books as I met them in 1978, the Official Traveller Universe, my own attempts at an ATU, and the Clement Sector and Far Home.
 
-## Sources
+Sources:
 
 - _Book 1: Characters and Combat_, Game Designers' Workshop, 1977. The quotations on the referee are from this book; the absence of "Imperium" and "Imperial" was checked across Books 1–3.
 - Marc Miller, interviewed by Anders Blixt, _Fenix_ #1 (2004); English translation by Timothy Collinson, [_Freelance Traveller_](https://freelancetraveller.com/features/characters/fenixinterview.html), July/August 2022.

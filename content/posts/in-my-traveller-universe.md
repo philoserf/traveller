@@ -1,6 +1,6 @@
 ---
-title: "In My Traveller Universe"
-description: "From a first-level warrior’s map to the Little Black Books, the Imperium, the Bottom of the Hole, and the Distant Fringe: how one referee’s Traveller universe grew."
+title: In My Traveller Universe
+description: "From a first-level warrior's map to the Little Black Books, the Imperium, the Bottom of the Hole, and the Distant Fringe: how one referee's Traveller universe grew."
 date: 2026-11-23
 ---
 
@@ -12,7 +12,7 @@ The Little Black Books gave me what I needed to put flesh on those worlds: to po
 
 Then the books supplied a universe of their own. _Mercenary_, in 1978, assumed a remote, centralized government it called the Imperium. A year later _The Kinunir_ set an adventure inside it, and _The Spinward Marches_ mapped its worlds.
 
-I embraced the new setting, and the game moved into it. For many years my Traveller universe was our group’s variant of the Official Traveller Universe. We took turns as referee, and each of us built out the corner where our campaigns ran. We explored the Spinward Marches and fought in the Fifth Frontier War. We ran trade and treason among the worlds of the Core, and fought pirates in the space between there and the Marches. The setting moved on, and we followed it: the civil war, the Virus, the pocket empires, and the Reformation Coalition of _The New Era_.
+I embraced the new setting, and the game moved into it. For many years my Traveller universe was our group's variant of the Official Traveller Universe. We took turns as referee, and each of us built out the corner where our campaigns ran. We explored the Spinward Marches and fought in the Fifth Frontier War. We ran trade and treason among the worlds of the Core, and fought pirates in the space between there and the Marches. The setting moved on, and we followed it: the civil war, the Virus, the pocket empires, and the Reformation Coalition of _The New Era_.
 
 My first attempts at an alternate Traveller universe were hard going, because in my head I was competing with the Official Traveller Universe, by then well developed in all its variant forms. The one that stuck, though I never finished it, was the Bottom of the Hole: a setting at the far end of a wormhole, much like the Clement Sector I found years later. There we built new worlds, away from an Earth history that is still our future.
 
@@ -22,7 +22,7 @@ Some time as an editor on the Traveller Wiki led me to Far Home and the Distant 
 
 Next week, _Cardboard and Hexagons_ goes back to the hex-and-counter wargames Traveller grew up beside. Later I sketch a wargame of my own, where no news travels faster than a ship. _Traveller for the Mid-Twenty-First Century_ takes the 1977 worldview apart: what still holds the universe up, and what someone building it today would change. In between, I post from my notebook.
 
-## Sources
+Sources:
 
 - _Book 4: Mercenary_, Game Designers' Workshop, 1978. The Imperium passage is paraphrased from its introduction as quoted in [Retrospective: Beyond](https://grognardia.blogspot.com/2022/09/retrospective-beyond.html), Grognardia, September 2022, and [Mercy, Mercenary, Me](https://rockymountainnavy.com/2022/02/08/travellerrpg-tuesday-mercy-mercenary-me-travellerrpg-mercenary-book-4-gdw-1978/), Rocky Mountain Navy, February 8, 2022.
 - _Adventure 1: The Kinunir_ and _Supplement 3: The Spinward Marches_, Game Designers' Workshop, 1979; publication months from [Mayday: Announcing FTB Origins](https://www.designers-and-dragons.com/2026/05/01/mayday-announcing-ftb-origins/), Designers & Dragons, May 1, 2026.

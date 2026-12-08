@@ -1,7 +1,8 @@
 ---
-title: "Maret Saul Ondra on Jump Space and Losing Place"
-description: "Fiction set in the Official Traveller Universe: a free trader’s crewman, home after thirty-four years, on jump space as a placeless nowhere and jump sickness as grief for here."
+title: Maret Saul Ondra on Jump Space and Losing Place
+description: "Fiction set in the Official Traveller Universe: a free trader's crewman, home after thirty-four years, on jump space as a placeless nowhere and jump sickness as grief for here."
 date: 2026-12-28
+slug: maret-saul-ondra
 ---
 
 _Being a recording found in the personal effects of one Maret Saul Ondra, citizen of Sorel (Spinward Marches 2137), deceased 1105 Imperial, age 91 standard. Provenance: Ondra family archive. Transcript follows._
