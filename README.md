@@ -8,7 +8,7 @@ A Hugo site styled after the 1977 Little Black Books: the home page is the Book 
 
 `task setup` installs the toolchain from `Brewfile`. Then `task dev` serves locally, `task check` runs the strict build in memory, and `task deploy` builds and deploys by hand.
 
-`task new:post -- <slug>` starts a post in `content/posts/`. Posts start as drafts with no date; to publish, add the go-live `date` and remove `draft: true`. `BACKLOG.md` lists the posts planned but not yet started; `hugo list drafts` shows the ones in progress, and `task dev` renders them locally.
+Posts come from the author's notes vault: its `publish.py` opens a pull request that writes `content/posts/`, so post files are never edited here.
 
 ## Deployment
 
