@@ -2,6 +2,7 @@
 title: The Road from Jenghe
 description: "Fiction set in the Official Traveller Universe: failed cadet, convicted fraud, and eight years a Scout courier, a man of forty-one stands under a worn hundred-ton ship on Jenghe and asks for the maintenance logs."
 date: 2027-01-11
+eyebrow: Fiction
 ---
 
 By forty-one, he had been thrown out of one academy, sent to prison once, refused by two respectable professions, employed for eight years by the Imperial Interstellar Scout Service, and become locally famous for reasons he preferred not to hear summarized.
