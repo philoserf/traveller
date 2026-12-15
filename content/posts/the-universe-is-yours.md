@@ -46,10 +46,6 @@ So a single thread ties Far Home to the OTU: the same Terra, the same Vilani, on
 
 ---
 
-That is the stage. The next post walks it as one referee: the three books as I met them in 1978, the Official Traveller Universe, my own attempts at an ATU, and the Clement Sector and Far Home.
-
----
-
 Sources
 
 - _Book 1: Characters and Combat_, Game Designers' Workshop, 1977. The quotations on the referee are from this book; the absence of "Imperium" and "Imperial" was checked across Books 1–3.
