@@ -19,10 +19,6 @@ The armies were grand, but the group storytelling of role-playing won, and by 19
 
 The Little Black Books kept the brown ones' digest size and their trust in a referee to build a world, and went back to the six-sided dice I knew from the wargames. They left behind levels and classes. A Traveller arrives at the table with a career already behind them, and the game is what they do next.
 
----
-
-Next week, _Collecting Traveller_: how I came to own a collection without meaning to, and the times I tried to let it go.
-
 Sources:
 
 - [Chainmail (game)](<https://en.wikipedia.org/wiki/Chainmail_(game)>), Wikipedia: Gygax and Perren, Guidon Games, 1971, and its fantasy supplement.
