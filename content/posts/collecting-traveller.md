@@ -20,10 +20,6 @@ It came back anyway, the same way it had the first time, and grew to hold most e
 
 I saw how far it had come only when I sorted those shelves in the Midwest.
 
----
-
-Next week, _Traveller for the Mid-Twenty-First Century_ takes the 1977 worldview apart: what still holds the universe up, and what someone building it today would change.
-
 Sources:
 
 - [SORAG](https://en.wikipedia.org/wiki/SORAG), Wikipedia: Chuck Kallenbach II, Paranoia Press, 1981; the Zhodani intelligence and counter-intelligence agency.

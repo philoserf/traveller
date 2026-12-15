@@ -16,10 +16,6 @@ Most of these games played the same way: cardboard counters on a hex map, settle
 
 I enjoyed them all, but Traveller is the one that stuck. The wargames needed a table. Traveller I could play behind my eyes, standing in line, walking the dog, or sitting on the bus.
 
----
-
-Next week, _Chainmail and the Little Brown Books_ looks back at _Chainmail_, _En Garde!_, and the original _Dungeons & Dragons_, the games I played before Traveller.
-
 Sources:
 
 - [Afrika Korps (game)](<https://en.wikipedia.org/wiki/Afrika_Korps_(game)>), Wikipedia: Avalon Hill, 1964; the mounted hex map of North Africa, and attacks that need supply counters.
