@@ -20,7 +20,9 @@ It came back anyway, the same way it had the first time, and grew to hold most e
 
 I saw how far it had come only when I sorted those shelves in the Midwest.
 
-Sources:
+---
+
+Sources
 
 - [SORAG](https://en.wikipedia.org/wiki/SORAG), Wikipedia: Chuck Kallenbach II, Paranoia Press, 1981; the Zhodani intelligence and counter-intelligence agency.
 - [List of Traveller books](https://en.wikipedia.org/wiki/List_of_Traveller_books), Wikipedia: Digest Group Publications' _World Builders' Handbook_, 1989, and _The Traveller's Handbook_, the _Traveller20_ core book, 2002.
