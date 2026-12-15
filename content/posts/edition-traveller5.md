@@ -29,7 +29,9 @@ An imbalance becomes apparent in the architecture of the books themselves. Hundr
 
 Traveller5's greatest strength and deepest weakness arise from the same conviction: that making the constituent parts of a universe intelligible will make the universe itself intelligible. The game is closer in intellectual temperament to an engineering handbook crossed with a speculative encyclopedia than to most contemporary role-playing games. Yet its own injunction, MOARN—Map Only As Really Necessary—contains the principle that should govern the use of the entire work. Miller has provided machinery for answering almost any question a fictional universe might provoke. The art of refereeing remains knowing which questions are worth asking.
 
-Sources:
+---
+
+Sources
 
 - _Traveller5 Core Rules_, version 5.10, Far Future Enterprises, 2019: _Book 1: Characters and Combat_, _Book 2: Starships_, and _Book 3: Worlds and Adventures_.
 - _Traveller_, Books 1–3, Game Designers' Workshop, 1977.

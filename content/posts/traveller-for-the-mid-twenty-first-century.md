@@ -167,7 +167,9 @@ The price is small. Jump-space decoherence is one invented physical fact, and ev
 
 Every item on the keep list survives untouched, and the decoherence rule _strengthens_ two of them: crews matter, and the information lag now applies to minds as well as messages. A 1977 player would recognize the rules and the referee's subsector. A 2026 player would recognize the worlds.
 
-Sources:
+---
+
+Sources
 
 - [Clement Sector review (Freelance Traveller, second review)](https://freelancetraveller.com/features/reviews/gypsyknights/clement-jz.html)
 - [Clement Sector review (Freelance Traveller)](https://freelancetraveller.com/features/reviews/gypsyknights/clement-mr.html)

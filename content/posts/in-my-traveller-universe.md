@@ -18,7 +18,9 @@ My first attempts at an alternate Traveller universe were hard going, because in
 
 Some time as an editor on the Traveller Wiki led me to Far Home and the Distant Fringe. The work was thrilling and freeing, and it showed me what else a Traveller universe could be. I admired Far Home, but we never played there.
 
-Sources:
+---
+
+Sources
 
 - _Book 4: Mercenary_, Game Designers' Workshop, 1978. The Imperium passage is paraphrased from its introduction as quoted in [Retrospective: Beyond](https://grognardia.blogspot.com/2022/09/retrospective-beyond.html), Grognardia, September 2022, and [Mercy, Mercenary, Me](https://rockymountainnavy.com/2022/02/08/travellerrpg-tuesday-mercy-mercenary-me-travellerrpg-mercenary-book-4-gdw-1978/), Rocky Mountain Navy, February 8, 2022.
 - _Adventure 1: The Kinunir_ and _Supplement 3: The Spinward Marches_, Game Designers' Workshop, 1979; publication months from [Mayday: Announcing FTB Origins](https://www.designers-and-dragons.com/2026/05/01/mayday-announcing-ftb-origins/), Designers & Dragons, May 1, 2026.

@@ -16,7 +16,9 @@ Most of these games played the same way: cardboard counters on a hex map, settle
 
 I enjoyed them all, but Traveller is the one that stuck. The wargames needed a table. Traveller I could play behind my eyes, standing in line, walking the dog, or sitting on the bus.
 
-Sources:
+---
+
+Sources
 
 - [Afrika Korps (game)](<https://en.wikipedia.org/wiki/Afrika_Korps_(game)>), Wikipedia: Avalon Hill, 1964; the mounted hex map of North Africa, and attacks that need supply counters.
 - [Tac Air](https://en.wikipedia.org/wiki/Tac_Air), Wikipedia, and [Back to the future? TAC AIR (Avalon Hill, 1987)](https://rockymountainnavy.com/2019/05/22/back-to-the-future-tac-air-avalon-hill-1987-wargame/), Rocky Mountain Navy, May 22, 2019: a military training game revised for Avalon Hill.
