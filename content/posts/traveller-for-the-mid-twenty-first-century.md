@@ -12,7 +12,7 @@ The update is about worldview, not rules. Every edition since 1977 has reworked 
 
 The goal is the setting someone would build **today**, starting from the same sources and the same fun: small ships, long distances, thin margins, and people who matter because nobody is coming to help.
 
-Much of what dates Traveller can't be deleted, because it holds the game up. So each concept faces one test: **what job does it do, and does the update still get that job done?** The answers fall three ways. Some concepts still do their job and still make sense, and they stay. Some read as dated, but a current version does the same job, and they change. The rest are judgment calls, where changing the concept would change what Traveller _is_.
+Much of what dates Traveller can't be deleted, because it holds the game up. So each concept faces one test: **what job does it do, and does the update still get that job done?** The answers fall three ways. Some concepts still do their job and still make sense, and they stay. Some read as dated, but a current version does the same job, and they change; the proposed setting below makes those changes. The rest are judgment calls, where changing the concept would change what Traveller _is_.
 
 ## What to keep, and why
 
@@ -25,19 +25,6 @@ Much of what dates Traveller can't be deleted, because it holds the game up. So 
 | **Tech level varies world to world**                     | Uneven access to the same technology reads truer now than in 1977.                                                                                                                                                                                        |
 | **The referee builds the universe**                      | The three books ship dice and tables and leave the map blank. A subsector rolled at the table, with nothing known beyond its edge, is the strongest thing 1977 left, and it is why this update can start fresh.                                           |
 | **Frontier law and local improvisation**                 | This is the play space. The center can't reach the edge in time, so people at the edge decide.                                                                                                                                                            |
-
-## What to change, and why
-
-| Concept                          | From (1977)                                            | To (today)                                                                                                    | Why                                                                                                                                                      |
-| -------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **World generation**             | One biome, one government, one law level               | Exoplanet realism: red dwarfs, tidal locking, water worlds, rogue bodies, several regions per world           | It costs play nothing and adds texture.                                                                                                                  |
-| **Information on a world**       | A world is uninformed until a ship arrives             | Every world runs its own networks, surveillance regime, and information ecology; the lag is _between_ worlds  | No modern society is unnetworked. The change keeps the information lag intact and makes it sharper: each world has its own consensus, and they disagree. |
-| **Ecology and climate**          | Barely present                                         | A first-order fact about every world: terraforming debt, collapse, carrying capacity                          | Climate now frames most stories about a world, and it gives patrons real problems.                                                                       |
-| **Careers**                      | Military and professional services, then mustering out | Add contract, gig, corporate, and precarious lives; keep the biography mechanic                               | It reflects today's working lives. The mechanic is the part worth keeping; the 1970s career list can go.                                                 |
-| **Corporate power**              | Merchants as one service among six                     | Foreground corporations alongside the nobility                                                                | It matches where power sits today, and it gives patrons an employer.                                                                                     |
-| **The polity's viewpoint**       | A distant government in the background                 | Whatever polity the referee places, told with its costs visible: client worlds, absorbed cultures, extraction | Readers now see empire as a system with a story about itself. Showing its costs leaves play as it is and deepens every patron encounter.                 |
-| **Identity and family defaults** | 1970s defaults                                         | Current defaults for gender, family, and personhood                                                           | Players stop tripping over assumptions the rules never needed.                                                                                           |
-| **Battlefield technology**       | Slug-throwers and lasers, no robots, no drones         | Drones and autonomous systems are common; a human still makes the decision                                    | Real combat has changed. Keeping a human at the decision point is what keeps the player relevant.                                                        |
 
 ## Judgment calls that could change the nature of Traveller
 
@@ -65,7 +52,7 @@ Nobility can be a ceremonial layer over corporate and bureaucratic power. It can
 
 Free traders work _within_ a system. The three books barely sketch one, so the update has to pick, and the pick matters: if the setting makes its polity the villain, play becomes resistance and the game becomes a different genre.
 
-The polity can be one distant interstellar state, shown with its costs but kept as the frame. It can be rival states, as in 2300AD. Or there can be no polity above the world at all, as in most of Clement Sector.
+The polity can be one distant interstellar state, shown with its costs but kept as the frame. It can be rival states, as in GDW's 2300AD. Or there can be no polity above the world at all, as in most of Clement Sector.
 
 ### Psionics
 
@@ -107,10 +94,6 @@ Some 36 billion of the region's 127 billion sophonts belong to many small native
 
 The Fringe shows the AI call can be settled without dumb computers. Limit the ship, not the mind, and keep the frontier honest with a catastrophe people remember.
 
-### 2300AD (GDW 1986; now Mongoose's in-house ATU)
-
-Nation-states carried into space after a world war. The stutterwarp drive replaces jump, and France leads the powers. Replacing the empire with rival nations makes politics recognizable without making it allegorical, and the new drive shows that how ships move draws the map, and with it the game.
-
 ### HOSTILE (Zozer Games)
 
 Retro-industrial frontier in the mold of _Alien_ and _Outland_: corporate exploitation, blue-collar crews, machinery rather than yachts. Travel is measured in parsecs per week instead of jumps. Its politics are modern, with corporations as the empire, but its technology stays _retro on purpose_, as an aesthetic. Dated technology works when the setting owns it as a style instead of passing it off as a forecast, which gives the AI call another option.
@@ -121,7 +104,7 @@ Hard science fiction in our own solar system at TL 9. The Earth and the Moon are
 
 ### What the ATUs agree on
 
-Every one of them keeps small crews, dangerous travel, and lifepath character generation. Most drop or shrink the empire, none treats nobility as the main source of power, and most put corporations or nations forward as the powers players actually meet. The ones closest to Traveller constrain the drive to keep the map meaningful. Aliens are optional: Clement cuts living ones, 2300AD keeps a few, and the Distant Fringe makes them many small native peoples. None needs a roster of major races. And where a setting caps technology, the better ones give a catastrophe as the reason, as the Fringe does with its Voyagers.
+Every one of them keeps small crews, dangerous travel, and lifepath character generation. Most drop or shrink the empire, none treats nobility as the main source of power, and most put corporations or nations forward as the powers players actually meet. The ones closest to Traveller constrain the drive to keep the map meaningful. Aliens are optional: Clement cuts living ones, and the Distant Fringe makes them many small native peoples. None needs a roster of major races. And where a setting caps technology, the better ones give a catastrophe as the reason, as the Fringe does with its Voyagers.
 
 ## A proposed setting from the three books
 
