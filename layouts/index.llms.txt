@@ -4,6 +4,7 @@
 
 Author: {{ .Site.Params.author }}
 Base URL: {{ .Site.BaseURL }}
+Markdown source: each page's `<link rel="alternate" type="text/markdown">` points to its file under {{ .Site.Params.markdownSource }}
 
 ## Posts
 {{ range partialCached "posts.html" . }}
