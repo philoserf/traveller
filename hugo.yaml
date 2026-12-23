@@ -14,6 +14,8 @@ disableKinds: [taxonomy, term]
 taxonomies: {} # intentionally empty to disable tags and categories
 
 params:
+  # Where content/ is served as plain markdown: each page's rel=alternate link, and llms.txt
+  markdownSource: "https://raw.githubusercontent.com/philoserf/traveller/main/content/"
   author: "Mark Ayers"
   description: "Campaigns and commentary for the 1977 Classic Traveller rules: the Little Black Books before the Official Traveller Universe, with some notes on what came after."
   # The page colors the browser shows around the site: interior paper in
