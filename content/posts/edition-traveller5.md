@@ -33,5 +33,5 @@ Traveller5's greatest strength and deepest weakness arise from the same convicti
 
 Sources
 
-- _Traveller5 Core Rules_, version 5.10, Far Future Enterprises, 2019: _Book 1: Characters and Combat_, _Book 2: Starships_, and _Book 3: Worlds and Adventures_.
+- _Traveller5 Core Rules_, version 5.10, Far Future Enterprises, 2019.
 - _Traveller_, Books 1–3, Game Designers' Workshop, 1977.
