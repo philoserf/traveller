@@ -1,7 +1,7 @@
 ---
 title: Traveller5 builds a procedural machine for generating science fiction universes
 description: In 1977 the three black books ran to 132 numbered pages. Traveller5 fills the same three titles with more than 800. What did Marc Miller build with all that room, and what did he leave to the referee?
-date: 2027-01-04
+date: 2027-02-22
 slug: edition-traveller5
 ---
 

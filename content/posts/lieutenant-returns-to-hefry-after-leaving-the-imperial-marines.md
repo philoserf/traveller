@@ -2,7 +2,7 @@
 title: Lieutenant returns to Hefry after leaving the Imperial Marines
 description: "Fiction set in the Official Traveller Universe: a lieutenant of thirty comes home to airless Hefry with two uniforms, a law degree, a commendation, and no convincing explanation for why the Imperial Marines let her go."
 eyebrow: Fiction
-date: 2027-01-25
+date: 2027-01-18
 ---
 
 At thirty, the lieutenant came home to Hefry with two uniforms, a law degree, a service commendation her mother intended to frame, and no convincing explanation for why the Imperial Marines had declined to keep her.
