@@ -1,7 +1,7 @@
 ---
 title: First Blood in Traveller
 description: One hit from a rifle puts an average person on the floor nine times in ten, and it can't kill them. Players have called Traveller combat deadly ever since 1977. Are they right?
-date: 2027-02-15
+date: 2027-01-25
 ---
 
 A rifle in the 1977 Book 1 does three dice of damage. Fired at an average person, with 7s in Strength, Dexterity, and Endurance, the first hit knocks them unconscious nine times in ten. It can't kill them. Death takes all three characteristics to zero, which is 21 points, and three dice stop at 18. The system players remember as deadly is better described as quick: it ends a fight fast, and most of the people it puts down wake up.
@@ -20,14 +20,14 @@ There are no hit points. Wounds come off Strength, Dexterity, and Endurance. One
 
 Against that average person, with damage left over from one characteristic carried to the next, the first hit works out like this:
 
-| Weapon        | Damage | Unconscious or worse | Two at zero or worse | Dead |
-| ------------- | ------ | -------------------: | -------------------: | ---: |
-| Dagger        | 2D–3   |                  17% |                   0% |   0% |
-| Blade         | 2D     |                  58% |                   0% |   0% |
-| Revolver      | 3D–3   |                  63% |                   2% |   0% |
-| Rifle         | 3D     |                  91% |                  16% |   0% |
-| Shotgun       | 4D     |                  99% |                  56% |   3% |
-| Laser rifle   | 5D     |                 100% |                  85% |  22% |
+| Weapon      | Damage | Unconscious or worse | Two at zero or worse | Dead |
+| ----------- | ------ | -------------------: | -------------------: | ---: |
+| Dagger      | 2D–3   |                  17% |                   0% |   0% |
+| Blade       | 2D     |                  58% |                   0% |   0% |
+| Revolver    | 3D–3   |                  63% |                   2% |   0% |
+| Rifle       | 3D     |                  91% |                  16% |   0% |
+| Shotgun     | 4D     |                  99% |                  56% |   3% |
+| Laser rifle | 5D     |                 100% |                  85% |  22% |
 
 The second hit is the one to fear, and so is any laser.
 

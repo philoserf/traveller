@@ -1,7 +1,7 @@
 ---
 title: Death in Character Generation
 description: Jamison rolls a 3, the lowest number that keeps him alive. One pip less and Book 1 would have had him dead before play began. Why did Marc Miller let Traveller kill characters nobody had played yet?
-date: 2027-02-01
+date: 2027-01-11
 ---
 
 A character takes twenty minutes to roll: six characteristics, an enlistment throw, a term of service, its skills, a reenlistment throw, and another term. Then two dice come up short, and Book 1 doesn't say the character was wounded or sent home. It says the character is dead and a new one must be generated. The book's own worked example comes within a pip of it. Jamison, the merchant whose career Book 1 follows term by term, rolls the lowest number that keeps him alive (p. 24):
@@ -59,8 +59,6 @@ The rule is the referee's to keep or change, and tables have long changed it. Wi
 Not every table takes the rule, or generation itself, that seriously. On Maliszewski's post one reader called character generation "the best part of the game," and Dick McGee answered the next day that "a game where character generation really was the best part of the game wouldn't be worth playing." Stargazer, in a 2009 comment on his own review of the game, said of dying in generation that "back in the day we just ignored that result."
 
 Whatever a table decides, the rule says what kind of universe Book 1 sets out: one that was dangerous before the characters arrived and that play doesn't make safe. Death is on the dice again at the end of every low passage (p. 21): "Because of the intrinsic dangers of this method of travel, a basic throw of 5+ applies when the journey is over and a low passenger is revived. Failure of the throw results in death."
-
-See also: [Traveller5 builds a procedural machine for generating science fiction universes](/posts/edition-traveller5/)
 
 ---
 

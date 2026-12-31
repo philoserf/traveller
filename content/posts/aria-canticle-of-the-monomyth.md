@@ -1,7 +1,7 @@
 ---
 title: Aria Canticle of the Monomyth
 description: 'Stu Horvath called it "perhaps the apogee of the high concept RPG." Andrew Rilstone called it "quite literally unplayable." What was Aria: Canticle of the Monomyth trying to be?'
-date: 2027-01-18
+date: 2027-04-05
 ---
 
 Aria: Canticle of the Monomyth holds an odd place in the history of tabletop roleplaying. It is one of the most ambitious RPGs ever published, and also one of the most spectacular failures of execution in the medium. Thirty years after its 1994 release, it is remembered—when remembered at all—as a cautionary parable about the distance between a design vision and a playable game, and as a source of ideas that other designers would eventually make work.

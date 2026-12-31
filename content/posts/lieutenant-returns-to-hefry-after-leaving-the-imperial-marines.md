@@ -2,7 +2,7 @@
 title: Lieutenant returns to Hefry after leaving the Imperial Marines
 description: "Fiction set in the Official Traveller Universe: a lieutenant of thirty comes home to airless Hefry with two uniforms, a law degree, a commendation, and no convincing explanation for why the Imperial Marines let her go."
 eyebrow: Fiction
-date: 2027-01-25
+date: 2027-01-18
 ---
 
 At thirty, the lieutenant came home to Hefry with two uniforms, a law degree, a service commendation her mother intended to frame, and no convincing explanation for why the Imperial Marines had declined to keep her.
@@ -23,7 +23,7 @@ Her mother met her at Hefry Downport and inspected her with the frankness she ha
 
 "Then they've put it in the wrong places."
 
-She took her mother's bag before her mother could take hers.
+She picked up her bag before her mother could.
 
 Her mother stood back and looked at the lieutenant's bars on her uniform, then at her face, as though deciding which had changed more.
 
@@ -319,7 +319,7 @@ Eventually someone had to decide.
 
 That was the discovery she brought home from the Marines, though she did not yet know what use to make of it.
 
-Two days after her return to Hefry, she borrowed the family crawler and drove beyond the settlement. The vehicle still pulled left. The ventilation fan had developed an irregular tick that appeared every fifth or sixth cycle.
+Two days after her return to Hefry, she borrowed the family crawler and drove beyond the settlement. It pulled left, like the truck. The ventilation fan had developed an irregular tick that appeared every fifth or sixth cycle.
 
 She followed an old service road toward the ridge where, as a girl, she had first been allowed to drive alone.
 

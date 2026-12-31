@@ -1,7 +1,7 @@
 ---
 title: "Book 1: Characters and Combat"
 description: Forty-four pages, two dice, and a pencil. The 1977 Book 1 hands a player an adult with a career, a rank, and sometimes a ship, and hands the referee an empty universe. What did GDW expect the two to do with each other?
-date: 2027-02-08
+date: 2027-01-04
 slug: gdw-book-1-characters-and-combat
 ---
 
@@ -27,7 +27,7 @@ GDW revised Book 1 in 1981, and the revision changed more than its wording. It g
 
 Book 1 gives the player an adult with a past, someone who has served, aged, and mustered out before play begins, and it leaves the universe that adult walks into to the referee. The characters arrive with history, the universe arrives empty, and the campaign is the meeting of the two.
 
-See also: [The Universe Is Yours](/posts/the-universe-is-yours/), [Death in Character Generation](/posts/death-in-character-generation/)
+See also: [The Universe Is Yours](/posts/the-universe-is-yours/)
 
 ---
 
