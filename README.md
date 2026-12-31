@@ -4,6 +4,8 @@ The site at [traveller.philoserf.com](https://traveller.philoserf.com/): _A Refe
 
 A Hugo site styled after the 1977 Little Black Books: the home page is the Book 1 cover, and any other page is an interior page. Scaffolded from [philoserf/sandbox](https://github.com/philoserf/sandbox).
 
+The [architectural decisions](docs/adr/) trace how the tools page became a notebook and how posts get from the vault to the site.
+
 ## Usage
 
 `task setup` installs the toolchain from `Brewfile`. Then `task dev` serves locally, `task check` runs the strict build in memory, and `task deploy` builds and deploys by hand.
