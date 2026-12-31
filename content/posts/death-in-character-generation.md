@@ -6,7 +6,7 @@ date: 2027-01-11
 
 A character takes twenty minutes to roll: six characteristics, an enlistment throw, a term of service, its skills, a reenlistment throw, and another term. Then two dice come up short, and Book 1 doesn't say the character was wounded or sent home. It says the character is dead and a new one must be generated. The book's own worked example comes within a pip of it. Jamison, the merchant whose career Book 1 follows term by term, rolls the lowest number that keeps him alive (p. 24):
 
-> In his second term of service, the rapidly maturing Jamison finds himself faced with some danger [survival throw required is 5+, with a DM of +2 allowed for intelligence; he rolls 3, which is the lowest possible and still survive (3+2=5)] possibly a pirate raid, but does stay alive.
+> In his second term of service, the rapidly maturing Jamison finds himself faced with some danger \[survival throw required is 5+, with a DM of +2 allowed for intelligence; he rolls 3, which is the lowest possible and still survive (3+2=5)\] possibly a pirate raid, but does stay alive.
 
 ## What Book 1 says
 

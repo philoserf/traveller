@@ -25,7 +25,11 @@ GDW revised Book 1 in 1981, and the revision changed more than its wording. It g
 
 ## Where it was going
 
-Book 1 gives the player an adult with a past, someone who has served, aged, and mustered out before play begins, and it leaves the universe that adult walks into to the referee. The characters arrive with history, the universe arrives empty, and the campaign is the meeting of the two.
+Book 1 ends with one side of the table ready to play. The player has Jamison: thirty-eight years old, a captain, passed over by the service he gave twenty years. He has a ship, and ten years of payments on it.
+
+The referee has a blank map. The book asks for a universe to put on it, and then for something smaller: a rumor, some talk in a bar, a clue that may be false. The referee's imagination, it says, is what the other players "use as a springboard to adventure" (p. 3).
+
+So neither side can start alone. Jamison needs somewhere to take that ship, and the empty map needs someone with a reason to cross it. The payment is due every month.
 
 See also: [The Universe Is Yours](/posts/the-universe-is-yours/)
 
